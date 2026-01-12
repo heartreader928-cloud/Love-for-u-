@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Favorite Person ❤️</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body{
+  background:#0b0b0b;
+  color:#fff;
+  overflow:hidden;
+}
+.page{
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:25px;
+  opacity:0;
+  transform:scale(1.05);
+  transition:0.6s ease;
+}
+.page.active{
+  opacity:1;
+  transform:scale(1);
+}
+h1{
+  font-size:26px;
+  margin-bottom:12px;
+}
+p{
+  font-size:16px;
+  opacity:0.92;
+  line-height:1.6;
+}
+button{
+  margin-top:30px;
+  padding:12px 28px;
+  border:none;
+  border-radius:30px;
+  background:#ff4d6d;
+  color:#fff;
+  font-size:15px;
+  cursor:pointer;
+}
+.cat{
+  position:absolute;
+  font-size:38px;
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float{
+  0%,100%{ transform:translateY(0); }
+  50%{ transform:translateY(-15px); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active">
+  <div class="cat" style="top:10%; left:15%;">😺</div>
+  <div class="cat" style="bottom:15%; right:20%;">🐾</div>
+  <h1>Hey You ❤️</h1>
+  <p>
+    I don’t know the perfect way to start this,<br>
+    but I know one thing for sure.<br>
+    You are someone truly special to me,<br>
+    and this little surprise is just for you.
+  </p>
+  <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+  <div class="cat" style="top:20%; right:10%;">🐱</div>
+  <div class="cat" style="bottom:20%; left:15%;">😽</div>
+  <h1>You Make Me Smile</h1>
+  <p>
+    No matter how hard my day goes,<br>
+    one message from you changes everything.<br>
+    Your words, your presence, your vibe,<br>
+    they make my heart feel light and happy.
+  </p>
+  <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+  <div class="cat" style="top:15%; left:20%;">🐈</div>
+  <div class="cat" style="bottom:18%; right:18%;">🐾</div>
+  <h1>Little Moments</h1>
+  <p>
+    It’s not always about big things or grand plans.<br>
+    It’s about late-night talks, silly laughs,<br>
+    random memories we create without trying,<br>
+    moments that stay quietly in my heart.
+  </p>
+  <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page">
+  <div class="cat" style="top:12%; right:22%;">😻</div>
+  <div class="cat" style="bottom:22%; left:12%;">🐱</div>
+  <h1>You’re My Safe Place</h1>
+  <p>
+    With you, I don’t have to pretend anything.<br>
+    I can be silent, I can be loud, I can be me.<br>
+    Somehow, you make everything feel calm,<br>
+    like I finally belong somewhere.
+  </p>
+  <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page">
+  <div class="cat" style="top:18%; left:18%;">🐾</div>
+  <div class="cat" style="bottom:18%; right:18%;">😺</div>
+  <h1>Stay With Me ❤️</h1>
+  <p>
+    I don’t promise perfection or fairy tales,<br>
+    but I promise honesty, care, and effort.<br>
+    Not just today, not just for now,<br>
+    but in every tomorrow, I want you with me.
+  </p>
+</div>
+
+<script>
+let index = 0;
+const pages = document.querySelectorAll('.page');
+
+function nextPage(){
+  pages[index].classList.remove('active');
+  index++;
+  if(index < pages.length){
+    pages[index].classList.add('active');
+  }
+}
+</script>
+
+</body>
+</html>
